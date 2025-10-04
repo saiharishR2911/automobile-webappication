@@ -1,0 +1,244 @@
+/* Global Styles */
+.home {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* Hero Slider */
+.hero-slider {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  overflow: hidden;
+  border-radius: 10px;
+  margin: 20px auto;
+}
+
+.hero-slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.6s ease-in-out;
+}
+
+.hero-slide.active {
+  opacity: 1;
+}
+
+.hero-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.8);
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.slider-btn:hover {
+  background: rgba(255, 255, 255, 1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.prev-btn {
+  left: 15px;
+}
+
+.next-btn {
+  right: 15px;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+.slide-indicators {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  text-align: center;
+}
+
+.indicator {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 0 5px;
+  border-radius: 50%;
+  background: #ccc;
+  border: none;
+  cursor: pointer;
+}
+
+.indicator.active {
+  background: #ff5722;
+}
+
+/* Main Section */
+.home-main-content {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.home-content-container h1 {
+  font-size: 2.5rem;
+  color: #222;
+}
+
+.home-content-container p {
+  font-size: 1rem;
+  color: #666;
+  margin-top: 10px;
+}
+
+/* Cars Section */
+.cars-section {
+  padding: 40px 20px;
+}
+
+.cars-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.car-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.car-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.car-info {
+  padding: 15px;
+  text-align: center;
+}
+
+.car-info h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  font-size: 0.8rem;
+  padding: 5px 10px;
+  border-radius: 8px;
+  color: white;
+}
+
+.most-searched {
+  background-color: #ff9800;
+}
+
+.electric {
+  background-color: #4caf50;
+}
+
+.upcoming-badge {
+  background-color: #2196f3;
+}
+
+/* Upcoming Cars */
+.upcoming-section {
+  padding: 50px 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #444;
+}
+
+.upcoming-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.car-card.upcoming img {
+  height: 200px;
+}
+
+/* Brands Section */
+.brands-section {
+  padding: 50px 20px;
+}
+
+.brands-column {
+  display: flex;
+  flex-wrap:rap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.brand-card {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 120px;
+  transition: all 0.3s ease;
+}
+
+.brand-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.brand-logo {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #ff5722;
+}
+
+.brand-name {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-slider {
+    height: 45vh;
+  }
+
+  .home-content-container h1 {
+    font-size: 2rem;
+  }
+
+}
+.brand-logo img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+

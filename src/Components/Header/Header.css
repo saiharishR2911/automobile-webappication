@@ -1,0 +1,17 @@
+.header {
+  background: linear-gradient(135deg, #34656D 0%, #FAF8F1 100%);
+  color: white;
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.header-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.header-content p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
